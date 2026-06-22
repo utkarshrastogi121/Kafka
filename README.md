@@ -137,4 +137,3 @@ node producer.js
 > tony north
 ```
 
-✕Merlin
